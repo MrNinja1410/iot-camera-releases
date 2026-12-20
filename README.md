@@ -137,7 +137,7 @@ It's built for **home-lab users, network engineers, and security teams** who wan
 <img src="docs/screenshots/motion-zones.png" alt="Camera feed with drawn motion-detection zones and sensitivity sliders" width="850" />
 
 ### Geolocation & Password reset
-<img src="https://imgup.uk/i/AEwpdxQ3sL2Z.png" alt="Analytics dashboard charting motion events and device uptime" width="850" />
+<img src="https://imgup.uk/i/HaZQeRldTvNn.png" alt="Analytics dashboard charting motion events and device uptime" width="850" />
 
 ### Live multi-camera view
 <img src="https://imgup.uk/i/l8kNNRZ8dm0A.png" alt="Grid of live camera feeds with per-camera status" width="850" />
